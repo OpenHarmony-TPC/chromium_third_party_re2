@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "re2",
+        "License": "BSD-3-Clause",
+        "License File": "LICENSE",
+        "Version Number": "e7aec5985072c1dbe735add802653ef4b36c231a",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/google/re2.git@e7aec5985072c1dbe735add802653ef4b36c231a",
+        "Description": "第三方软件re2，快速安全的C++正则表达式引擎"
+    }
+]
